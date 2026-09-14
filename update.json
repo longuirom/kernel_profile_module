@@ -1,6 +1,6 @@
 {
   "changelog": "https://github.com/longuirom/kernel_profile_module/CHANGELOG.md",
-  "version": "v1.0.4",
-  "versionCode": 5,
-  "zipUrl": "https://raw.githubusercontent.com/longuirom/kernel_profile_module/refs/heads/master/LongKernelProfileModule-v1.0.4.zip"
+  "version": "v2.0.0",
+  "versionCode": 6,
+  "zipUrl": "https://raw.githubusercontent.com/longuirom/kernel_profile_module/refs/heads/master/LongKernelProfileModuleKsu-V2.0.0.zip"
 }
